@@ -1,0 +1,56 @@
+{
+  "fuente": "https://github.com/IBM/AMLSim",
+  "origen_usado": "/home/claude/work/amlsim_nn/data/origen_sintetico",
+  "sintetico": true,
+  "fecha_ingesta_utc": "2026-11-27T19:36:20+00:00",
+  "escenarios": {
+    "20K_fanin200cycle200": {
+      "nodes.csv": {
+        "origen": "/home/claude/work/amlsim_nn/data/origen_sintetico/20K_fanin200cycle200/nodes.csv",
+        "bytes": 106381,
+        "sha256": "bf72762a7018ab565962c16bffea498c6ee5ee7f7aec51baec73cfe54cce437e",
+        "filas": 6000,
+        "estado": "escrito"
+      },
+      "transactions.csv": {
+        "origen": "/home/claude/work/amlsim_nn/data/origen_sintetico/20K_fanin200cycle200/transactions.csv",
+        "bytes": 736083,
+        "sha256": "4145b5f16209fdc3a1b4c1b067bb31ddf7a41a31ff4f64e9230b916a41e842df",
+        "filas": 37186,
+        "estado": "escrito"
+      }
+    },
+    "20K_fanin200": {
+      "nodes.csv": {
+        "origen": "/home/claude/work/amlsim_nn/data/origen_sintetico/20K_fanin200/nodes.csv",
+        "bytes": 106372,
+        "sha256": "6aede108ad8744cab1a3f9b8a6b90f7b9a98a80a75f836cfc725053f1f605a3f",
+        "filas": 6000,
+        "estado": "escrito"
+      },
+      "transactions.csv": {
+        "origen": "/home/claude/work/amlsim_nn/data/origen_sintetico/20K_fanin200/transactions.csv",
+        "bytes": 731339,
+        "sha256": "be3e8e45b101e4afdba952516b78bd32757b87acedb2547c034f80692d3d2cd7",
+        "filas": 36952,
+        "estado": "escrito"
+      }
+    },
+    "20K_cycle200": {
+      "nodes.csv": {
+        "origen": "/home/claude/work/amlsim_nn/data/origen_sintetico/20K_cycle200/nodes.csv",
+        "bytes": 106393,
+        "sha256": "2eea3a5f4cf62fa65db3ff9df8cf74db4217fe13a2e3e144d21f70c487036530",
+        "filas": 6000,
+        "estado": "escrito"
+      },
+      "transactions.csv": {
+        "origen": "/home/claude/work/amlsim_nn/data/origen_sintetico/20K_cycle200/transactions.csv",
+        "bytes": 717792,
+        "sha256": "6eb84032bd52bd034041c7f121c133cec84290c8a4f8ba2f2bb7a2e1e33e705e",
+        "filas": 36266,
+        "estado": "escrito"
+      }
+    }
+  }
+}

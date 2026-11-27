@@ -1,0 +1,25 @@
+experimento,conjunto,cantidad,estimado,IC95_inf,IC95_sup,IC_excluye_cero
+con_variables_de_fuga,20K_cycle200,PR-AUC red,0.9349460699450183,0.8965478107893423,0.9656696089087031,False
+con_variables_de_fuga,20K_cycle200,PR-AUC logística,0.937721389528831,0.9017512900079493,0.9692148884275571,False
+con_variables_de_fuga,20K_cycle200,PR-AUC diferencia (red - log),-0.002775319583812638,-0.012151446385236705,0.005446684764105109,False
+con_variables_de_fuga,20K_cycle200,Recall@top5% red,0.9411640960821813,0.897791434091885,0.9761939983093829,False
+con_variables_de_fuga,20K_cycle200,Recall@top5% logística,0.9411640960821813,0.897791434091885,0.9761939983093829,False
+con_variables_de_fuga,20K_cycle200,Recall@top5% diferencia (red - log),0.0,0.0,0.0,False
+con_variables_de_fuga,20K_fanin200,PR-AUC red,0.8975065299972158,0.872148109152619,0.9211336166863434,False
+con_variables_de_fuga,20K_fanin200,PR-AUC logística,0.8950668402497443,0.8685917692972108,0.9196028209319913,False
+con_variables_de_fuga,20K_fanin200,PR-AUC diferencia (red - log),0.0024396897474715405,-0.0032505533615377166,0.00814438328741094,False
+con_variables_de_fuga,20K_fanin200,Recall@top5% red,0.7436379016734539,0.6896156279658336,0.7982966317177298,False
+con_variables_de_fuga,20K_fanin200,Recall@top5% logística,0.7402651396858067,0.6880733944954128,0.7922530140392848,False
+con_variables_de_fuga,20K_fanin200,Recall@top5% diferencia (red - log),0.00337276198764741,-6.053268765132891e-05,0.01308986409421334,False
+sin_variables_de_fuga,20K_cycle200,PR-AUC red,0.22639003676206934,0.17788251908734132,0.281576973480081,False
+sin_variables_de_fuga,20K_cycle200,PR-AUC logística,0.21488921980375347,0.1662084384933253,0.2683959887067156,False
+sin_variables_de_fuga,20K_cycle200,PR-AUC diferencia (red - log),0.011500816958315894,-0.018916009002945277,0.03997807759724377,False
+sin_variables_de_fuga,20K_cycle200,Recall@top5% red,0.5068850609512605,0.4251729897399189,0.5789775010044195,False
+sin_variables_de_fuga,20K_cycle200,Recall@top5% logística,0.4679310985008626,0.3910244360902256,0.5493133802816902,False
+sin_variables_de_fuga,20K_cycle200,Recall@top5% diferencia (red - log),0.038953962450397804,-0.03308756934223933,0.11279928544766174,False
+sin_variables_de_fuga,20K_fanin200,PR-AUC red,0.5984602807548837,0.542596417555358,0.6459043115370583,False
+sin_variables_de_fuga,20K_fanin200,PR-AUC logística,0.5736125949712555,0.5215260430465228,0.6209382226845452,False
+sin_variables_de_fuga,20K_fanin200,PR-AUC diferencia (red - log),0.024847685783628202,-0.0016938591483200481,0.05234592801731277,False
+sin_variables_de_fuga,20K_fanin200,Recall@top5% red,0.5558498095970457,0.5085533529166887,0.600546262382157,False
+sin_variables_de_fuga,20K_fanin200,Recall@top5% logística,0.533837894588542,0.4921206173006633,0.5752870967741935,False
+sin_variables_de_fuga,20K_fanin200,Recall@top5% diferencia (red - log),0.022011915008503635,0.0,0.04896880771598604,False

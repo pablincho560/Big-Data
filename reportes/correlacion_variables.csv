@@ -1,0 +1,14 @@
+variable_a,variable_b,rho_spearman
+n_recepciones,contrapartes_origen,0.9998163695709157
+n_montos_pequenos,prop_montos_pequenos,0.999704593215268
+n_envios,contrapartes_destino,0.9974399521927504
+n_tx,intensidad_relativa,0.9959404020742874
+flujo_neto,razon_recibido_enviado,0.9810585883344739
+n_tx,dias_activos,0.976286574063774
+dias_activos,intensidad_relativa,0.972715063919563
+n_recepciones,suma_recepciones,0.9191448886876011
+suma_recepciones,contrapartes_origen,0.9189176513595959
+suma_envios,contrapartes_destino,0.9172071232123058
+n_envios,suma_envios,0.9167132367361503
+razon_recibido_enviado,razon_fan_in_out,0.9153718795431769
+flujo_neto,razon_fan_in_out,0.9039976700443588

@@ -1,0 +1,15 @@
+# Núcleo: con esto corre todo el proyecto (datos, red NumPy con retropropagación a mano, estadísticas, interfaz y documentos en Markdown).
+# Probado con Python 3.13, numpy 2.5, pandas 3.0, scipy 1.18, scikit-learn 1.9 y matplotlib 3.11.
+# Los mínimos de abajo son los que declara el proyecto; no se probaron versiones anteriores a las indicadas arriba.
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+joblib>=1.3
+
+# --- Opcionales (descomente solo si los necesita) ---
+# pyarrow>=15.0        # guarda Plata y Oro también en Parquet; sin él se usa CSV y todo funciona igual
+# tensorflow>=2.16     # solo para  python src/pipeline.py --backend keras  (Python 3.9–3.12)
+# Para servir la API REST (src/api.py) o construir el contenedor: pip install -r requirements-servicio.txt
+# Para generar los .docx hace falta la herramienta pandoc (no es un paquete de Python): https://pandoc.org

@@ -1,0 +1,31 @@
+escenario,tabla,regla,descripcion,registros,pct_de_bronce
+20K_fanin200cycle200,cuentas,C1,Nulo o no numérico en columna obligatoria,0,0.0
+20K_fanin200cycle200,cuentas,C2,"es_fraude fuera de {0,1} o saldo negativo",0,0.0
+20K_fanin200cycle200,cuentas,C3,cuenta_id repetido en el escenario,0,0.0
+20K_fanin200cycle200,cuentas,C4,Centinela -1 en paso_fraude convertido a nulo,5725,0.9541666666666667
+20K_fanin200cycle200,cuentas,C5,Cuenta no fraudulenta con paso de fraude: se anula el paso,0,0.0
+20K_fanin200cycle200,transacciones,T1,Nulo o no numérico,0,0.0
+20K_fanin200cycle200,transacciones,T2,monto <= 0 o paso < 1,0,0.0
+20K_fanin200cycle200,transacciones,T3,Cuenta origen o destino inexistente,0,0.0
+20K_fanin200cycle200,transacciones,T4,Autotransferencia (origen = destino),15,0.00040337761523153874
+20K_fanin200cycle200,transacciones,T5,Duplicado exacto (tras redondear al centavo): se colapsa,471,0.012666057118270317
+20K_fanin200,cuentas,C1,Nulo o no numérico en columna obligatoria,0,0.0
+20K_fanin200,cuentas,C2,"es_fraude fuera de {0,1} o saldo negativo",0,0.0
+20K_fanin200,cuentas,C3,cuenta_id repetido en el escenario,0,0.0
+20K_fanin200,cuentas,C4,Centinela -1 en paso_fraude convertido a nulo,5790,0.965
+20K_fanin200,cuentas,C5,Cuenta no fraudulenta con paso de fraude: se anula el paso,0,0.0
+20K_fanin200,transacciones,T1,Nulo o no numérico,0,0.0
+20K_fanin200,transacciones,T2,monto <= 0 o paso < 1,0,0.0
+20K_fanin200,transacciones,T3,Cuenta origen o destino inexistente,0,0.0
+20K_fanin200,transacciones,T4,Autotransferencia (origen = destino),15,0.0004059320199177311
+20K_fanin200,transacciones,T5,Duplicado exacto (tras redondear al centavo): se colapsa,363,0.009823554882009092
+20K_cycle200,cuentas,C1,Nulo o no numérico en columna obligatoria,0,0.0
+20K_cycle200,cuentas,C2,"es_fraude fuera de {0,1} o saldo negativo",0,0.0
+20K_cycle200,cuentas,C3,cuenta_id repetido en el escenario,0,0.0
+20K_cycle200,cuentas,C4,Centinela -1 en paso_fraude convertido a nulo,5924,0.9873333333333333
+20K_cycle200,cuentas,C5,Cuenta no fraudulenta con paso de fraude: se anula el paso,0,0.0
+20K_cycle200,transacciones,T1,Nulo o no numérico,0,0.0
+20K_cycle200,transacciones,T2,monto <= 0 o paso < 1,0,0.0
+20K_cycle200,transacciones,T3,Cuenta origen o destino inexistente,0,0.0
+20K_cycle200,transacciones,T4,Autotransferencia (origen = destino),15,0.00041361054431147634
+20K_cycle200,transacciones,T5,Duplicado exacto (tras redondear al centavo): se colapsa,117,0.0032261622456295153

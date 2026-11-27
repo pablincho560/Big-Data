@@ -1,0 +1,99 @@
+{
+  "fecha_proceso": "2026-11-27T14:36:21",
+  "escenarios": {
+    "20K_fanin200cycle200": {
+      "cuentas": {
+        "bronce": 6000,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 5725,
+        "C5": 0,
+        "plata": 6000,
+        "cuarentena": 0
+      },
+      "transacciones": {
+        "bronce": 37186,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0,
+        "T4": 15,
+        "T5": 471,
+        "plata": 36700,
+        "suma_n_registros_origen": 37171,
+        "cuarentena": 15
+      }
+    },
+    "20K_fanin200": {
+      "cuentas": {
+        "bronce": 6000,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 5790,
+        "C5": 0,
+        "plata": 6000,
+        "cuarentena": 0
+      },
+      "transacciones": {
+        "bronce": 36952,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0,
+        "T4": 15,
+        "T5": 363,
+        "plata": 36574,
+        "suma_n_registros_origen": 36937,
+        "cuarentena": 15
+      }
+    },
+    "20K_cycle200": {
+      "cuentas": {
+        "bronce": 6000,
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 5924,
+        "C5": 0,
+        "plata": 6000,
+        "cuarentena": 0
+      },
+      "transacciones": {
+        "bronce": 36266,
+        "T1": 0,
+        "T2": 0,
+        "T3": 0,
+        "T4": 15,
+        "T5": 117,
+        "plata": 36134,
+        "suma_n_registros_origen": 36251,
+        "cuarentena": 15
+      }
+    }
+  },
+  "validaciones": {
+    "V01 cuentas: llave (escenario, cuenta_id) única": true,
+    "V02 cuentas: sin nulos en obligatorias": true,
+    "V03 cuentas: es_fraude en {0,1}": true,
+    "V04 cuentas: saldo_inicial >= 0": true,
+    "V05 cuentas: no fraude sin paso de fraude": true,
+    "V06 cuentas: sin centinela -1": true,
+    "V07 tx: tx_id único": true,
+    "V08 tx: sin nulos en obligatorias": true,
+    "V09 tx: monto > 0": true,
+    "V10 tx: monto con máximo 2 decimales": true,
+    "V11 tx: paso >= 1": true,
+    "V12 tx: origen distinto de destino": true,
+    "V13 tx: cuenta_origen existe en cuentas (FK)": true,
+    "V14 tx: cuenta_destino existe en cuentas (FK)": true,
+    "V15 tx: sin duplicados exactos": true,
+    "V16 tx: fecha = FECHA_BASE + paso": true,
+    "R 20K_fanin200cycle200: cuentas Bronce = Plata + cuarentena": true,
+    "R 20K_fanin200cycle200: tx Bronce = suma n_registros_origen + cuarentena": true,
+    "R 20K_fanin200: cuentas Bronce = Plata + cuarentena": true,
+    "R 20K_fanin200: tx Bronce = suma n_registros_origen + cuarentena": true,
+    "R 20K_cycle200: cuentas Bronce = Plata + cuarentena": true,
+    "R 20K_cycle200: tx Bronce = suma n_registros_origen + cuarentena": true
+  },
+  "aprobadas": "22 de 22"
+}

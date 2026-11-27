@@ -1,0 +1,1 @@
+Datos SINTÉTICOS generados por tests/datos_sinteticos.py con el formato crudo de AMLSim. No son del repositorio de IBM.

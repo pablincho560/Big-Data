@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scoring de riesgo SARLAFT · Red neuronal densa</title>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<header class="encabezado">
+  <div class="fila">
+    <h1>Scoring de riesgo SARLAFT con red neuronal densa
+      <small>AMLSim → Bronce → Plata → Oro → red 28‑64‑32‑16‑1 → motor de puntuación</small></h1>
+    <div class="insignias" id="insignias" aria-live="polite"></div>
+    <button class="tema" id="tema" type="button" aria-label="Cambiar tema claro u oscuro">Tema</button>
+  </div>
+</header>
+<nav class="pestanas" aria-label="Secciones"><div class="fila" id="pestanas" role="tablist"></div></nav>
+<main>
+  <div id="avisos"></div>
+  <section class="panel" id="p-simulador" role="tabpanel" aria-label="Simulador en vivo"></section>
+  <section class="panel" id="p-lote" role="tabpanel" aria-label="Lote"></section>
+  <section class="panel" id="p-etapas" role="tabpanel" aria-label="Etapas Bronce Plata Oro"></section>
+  <section class="panel" id="p-desempeno" role="tabpanel" aria-label="Desempeño"></section>
+  <section class="panel" id="p-umbral" role="tabpanel" aria-label="Umbral y costo"></section>
+  <section class="panel" id="p-entrenamiento" role="tabpanel" aria-label="Entrenamiento"></section>
+  <section class="panel" id="p-laboratorio" role="tabpanel" aria-label="Laboratorio"></section>
+  <section class="panel" id="p-documentos" role="tabpanel" aria-label="Documentos"></section>
+</main>
+<noscript><p class="aviso">Esta interfaz necesita JavaScript habilitado.</p></noscript>
+<script src="/graficos.js"></script>
+<script src="/laboratorio.js"></script>
+<script src="/app.js"></script>
+<script src="/paneles.js"></script>
+</body>
+</html>

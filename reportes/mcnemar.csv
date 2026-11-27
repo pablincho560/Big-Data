@@ -1,0 +1,5 @@
+experimento,conjunto,red_acierta_log_falla,log_acierta_red_falla,p_mcnemar_exacto
+con_variables_de_fuga,20K_cycle200,8,7,1.0
+con_variables_de_fuga,20K_fanin200,12,7,0.359283447265625
+sin_variables_de_fuga,20K_cycle200,108,28,2.784955761611638e-12
+sin_variables_de_fuga,20K_fanin200,77,11,2.401553173434181e-13
